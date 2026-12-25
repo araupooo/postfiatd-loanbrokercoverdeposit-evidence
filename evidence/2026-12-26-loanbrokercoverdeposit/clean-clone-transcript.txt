@@ -1,0 +1,21 @@
+Clean-clone verification transcript (local clone, no network)
+Source repository: pack26 (local path)
+
+$ git clone <pack26> /tmp/pack26-clean-clone
+Cloning into '/tmp/pack26-clean-clone'...
+done.
+
+$ cd /tmp/pack26-clean-clone && git rev-parse HEAD
+d8787aa18df01b389e14291cc6b825eb8ffc294f
+
+$ python3 evidence/2026-12-26-loanbrokercoverdeposit/harness/model.py > /tmp/pack26-clone-harness.json 2> /tmp/pack26-clone-harness.log; echo exit:$?
+exit:0
+
+$ cat /tmp/pack26-clone-harness.log
+HARNESS PASS: 50/50 cases passed
+digest: e1f2b5886de7107a901816ca32605831a80aa6a31b74c23d88ac9e264dea6f46
+
+$ cmp /tmp/pack26-clone-harness.json evidence/2026-12-26-loanbrokercoverdeposit/logs/harness.json && echo JSON_BYTE_IDENTICAL
+JSON_BYTE_IDENTICAL
+
+CLEAN CLONE PASS
