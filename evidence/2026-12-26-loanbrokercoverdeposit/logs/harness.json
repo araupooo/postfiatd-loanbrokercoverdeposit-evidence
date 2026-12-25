@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "format_type76_delegatable_nopriv",
+      "detail": "expected=76/delegatable/noPriv actual=76/delegatable/noPriv",
+      "pass": true
+    },
+    {
+      "case": "format_required_fields_mpt_amount",
+      "detail": "expected=sfLoanBrokerID:REQUIRED,sfAmount:REQUIRED+MPTSupported actual=sfLoanBrokerID:REQUIRED,sfAmount:REQUIRED+MPTSupported",
+      "pass": true
+    },
+    {
+      "case": "gate_lending_protocol_off",
+      "detail": "expected=temDISABLED actual=temDISABLED",
+      "pass": true
+    },
+    {
+      "case": "gate_single_asset_vault_off",
+      "detail": "expected=temDISABLED actual=temDISABLED",
+      "pass": true
+    },
+    {
+      "case": "gate_mptokens_v1_off",
+      "detail": "expected=temDISABLED actual=temDISABLED",
+      "pass": true
+    },
+    {
+      "case": "gate_domain_present_permissioned_domains_off",
+      "detail": "expected=temDISABLED actual=temDISABLED",
+      "pass": true
+    },
+    {
+      "case": "gate_domain_absent_permissioned_domains_off_passes",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "gate_domain_present_permissioned_domains_on_passes",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "gate_all_dependencies_on_passes",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "gate_checked_before_flags",
+      "detail": "expected=temDISABLED actual=temDISABLED",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_pass",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "flags_no_flags_pass",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "flags_nonuniversal_rejected",
+      "detail": "expected=temINVALID_FLAG actual=temINVALID_FLAG",
+      "pass": true
+    },
+    {
+      "case": "flags_checked_before_preflight",
+      "detail": "expected=temINVALID_FLAG actual=temINVALID_FLAG",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_broker_id",
+      "detail": "expected=temINVALID actual=temINVALID",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_amount",
+      "detail": "expected=temBAD_AMOUNT actual=temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "case": "preflight_negative_amount",
+      "detail": "expected=temBAD_AMOUNT actual=temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "case": "preflight_native_over_legal_net_max",
+      "detail": "expected=temBAD_AMOUNT actual=temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "case": "preflight_native_at_legal_net_max_passes",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "preflight_nonnative_always_legal_net",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_broker_before_bad_amount",
+      "detail": "expected=temINVALID actual=temINVALID",
+      "pass": true
+    },
+    {
+      "case": "preflight_smallest_positive_amount_passes",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "preclaim_broker_missing",
+      "detail": "expected=tecNO_ENTRY actual=tecNO_ENTRY",
+      "pass": true
+    },
+    {
+      "case": "preclaim_account_not_owner",
+      "detail": "expected=tecNO_PERMISSION actual=tecNO_PERMISSION",
+      "pass": true
+    },
+    {
+      "case": "preclaim_vault_missing",
+      "detail": "expected=tefBAD_LEDGER actual=tefBAD_LEDGER",
+      "pass": true
+    },
+    {
+      "case": "preclaim_wrong_asset",
+      "detail": "expected=tecWRONG_ASSET actual=tecWRONG_ASSET",
+      "pass": true
+    },
+    {
+      "case": "preclaim_can_transfer_passthrough_no_ripple",
+      "detail": "expected=terNO_RIPPLE actual=terNO_RIPPLE",
+      "pass": true
+    },
+    {
+      "case": "preclaim_can_transfer_passthrough_no_auth",
+      "detail": "expected=tecNO_AUTH actual=tecNO_AUTH",
+      "pass": true
+    },
+    {
+      "case": "preclaim_frozen_passthrough_iou",
+      "detail": "expected=tecFROZEN actual=tecFROZEN",
+      "pass": true
+    },
+    {
+      "case": "preclaim_frozen_passthrough_mpt_locked",
+      "detail": "expected=tecLOCKED actual=tecLOCKED",
+      "pass": true
+    },
+    {
+      "case": "preclaim_deep_frozen_pseudo_passthrough",
+      "detail": "expected=tecFROZEN actual=tecFROZEN",
+      "pass": true
+    },
+    {
+      "case": "preclaim_require_auth_strong_passthrough",
+      "detail": "expected=tecNO_LINE actual=tecNO_LINE",
+      "pass": true
+    },
+    {
+      "case": "preclaim_insufficient_holds_below_amount",
+      "detail": "expected=tecINSUFFICIENT_FUNDS actual=tecINSUFFICIENT_FUNDS",
+      "pass": true
+    },
+    {
+      "case": "preclaim_holds_equal_amount_passes",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "preclaim_holds_above_amount_passes",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_broker_missing_before_owner",
+      "detail": "expected=tecNO_ENTRY actual=tecNO_ENTRY",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_owner_before_vault_missing",
+      "detail": "expected=tecNO_PERMISSION actual=tecNO_PERMISSION",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_vault_before_wrong_asset",
+      "detail": "expected=tefBAD_LEDGER actual=tefBAD_LEDGER",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_wrong_asset_before_can_transfer",
+      "detail": "expected=tecWRONG_ASSET actual=tecWRONG_ASSET",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_can_transfer_before_frozen",
+      "detail": "expected=terNO_RIPPLE actual=terNO_RIPPLE",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_frozen_before_deep_frozen",
+      "detail": "expected=tecFROZEN actual=tecFROZEN",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_deep_frozen_before_auth",
+      "detail": "expected=tecLOCKED actual=tecLOCKED",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_auth_before_insufficient",
+      "detail": "expected=tecNO_LINE actual=tecNO_LINE",
+      "pass": true
+    },
+    {
+      "case": "preclaim_all_clear_success",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    },
+    {
+      "case": "apply_broker_missing_internal_no_effects",
+      "detail": "expected=tecINTERNAL| actual=tecINTERNAL|",
+      "pass": true
+    },
+    {
+      "case": "apply_vault_missing_internal_no_effects",
+      "detail": "expected=tecINTERNAL| actual=tecINTERNAL|",
+      "pass": true
+    },
+    {
+      "case": "apply_account_send_passthrough_no_cover_increase",
+      "detail": "expected=tecINSUFFICIENT_FUNDS|account_send:account->broker_pseudo:waive_transfer_fee actual=tecINSUFFICIENT_FUNDS|account_send:account->broker_pseudo:waive_transfer_fee",
+      "pass": true
+    },
+    {
+      "case": "apply_success_effect_order",
+      "detail": "expected=tesSUCCESS|account_send:account->broker_pseudo:waive_transfer_fee,cover_available+=amount,update_broker,associate_asset:broker:vault_asset actual=tesSUCCESS|account_send:account->broker_pseudo:waive_transfer_fee,cover_available+=amount,update_broker,associate_asset:broker:vault_asset",
+      "pass": true
+    },
+    {
+      "case": "apply_never_touches_debt_or_vault_totals",
+      "detail": "expected=no debt/vault-total effect actual=no debt/vault-total effect",
+      "pass": true
+    },
+    {
+      "case": "no_cover_maximum_check_in_preclaim",
+      "detail": "expected=tesSUCCESS actual=tesSUCCESS",
+      "pass": true
+    }
+  ],
+  "digest": "e1f2b5886de7107a901816ca32605831a80aa6a31b74c23d88ac9e264dea6f46",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
