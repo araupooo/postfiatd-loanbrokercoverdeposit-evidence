@@ -1,0 +1,22 @@
+name: tamper-abort
+
+on:
+  workflow_dispatch:
+
+jobs:
+  tamper-abort:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tampered copy must fail checksum verification
+        run: |
+          cp -r evidence/2026-12-26-loanbrokercoverdeposit /tmp/tampered
+          printf 'X' >> /tmp/tampered/REPORT.md
+          cd /tmp/tampered
+          if sha256sum -c MANIFEST.sha256; then
+            echo "tamper was NOT detected" >&2
+            exit 1
+          fi
+          echo "tamper detected as expected; aborting as designed"
+          exit 1
